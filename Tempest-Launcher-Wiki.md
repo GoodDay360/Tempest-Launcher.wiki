@@ -4,7 +4,7 @@
 # Why I can't start the game?
 - You can't start the game if your Java already running on your PC. Please close it!
 ## How to close my Java?
-***To close your running Java.***
+**To close your running Java.**
 - First, open Task Manager and click **More details** at the bottom of Task Manager.  
 🔰 If there is no button with the word More details no need to find it you're already in.
 - Secondly, Scroll and check one by one if you see the **Java process** click on it and press **End task**.
@@ -13,7 +13,7 @@
 - But Hey! It might be possible in a future update.
 ***
 # Add Tempest Launcher to Window Defender Exclusions
-🔰 **Use this method if your window defender/antivirus delete the file but on most PC there no need to do this.**  
+🔰 **Use this method if your window defender/antivirus delete the file but on most PC there is no need to do this.**  
 - Open up your window search bar and search `Window Security`<br /><br /><img src="https://i.imgur.com/yOKKqkR.png" width="800" height="600">
 - Follow the below gif to disable Window Defender<br /><br /><img src="https://i.imgur.com/5ns50oU.gif" width="800" height="600">
 - Install Tempest Launcher<br /><br /><img src="https://i.imgur.com/8EU9GkM.gif" width="800" height="600">
