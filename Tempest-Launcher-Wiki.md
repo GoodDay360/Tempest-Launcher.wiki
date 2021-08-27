@@ -8,5 +8,10 @@
 - But Hey! It might be possible in a future update.
 ***
 # Add Tempest Launcher to Window Defender Exclusions
+🔰 **Use this method if your window defender/antivirus delete the file but on most PC there no need to do this.**  
+- Open up your window search bar and search `Window Security`<br /><br /><img src="https://i.imgur.com/yOKKqkR.png" width="800" height="600">
+- Follow the below gif to disable Window Defender<br /><br /><img src="https://i.imgur.com/5ns50oU.gif" width="800" height="600">
+- Install Tempest Launcher<br /><br /><img src="https://i.imgur.com/8EU9GkM.gif" width="800" height="600">
+- Now add Tempest Launcher Path `%APPDATA%\.Tempest Launcher` to Window Defender Exclusions and Turn Window Defender Back on<br /><br /><img src="https://i.imgur.com/wlDzyej.gif" width="800" height="600">
 ***
 
