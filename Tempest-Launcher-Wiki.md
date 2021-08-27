@@ -10,7 +10,7 @@
 - Secondly, in the **Process** tab scroll down and check one by one if you see the **Java process** click on it and press **End task**.
 ### 🔰 Why do I need to close the currently running Java?
 - Currently, Tempest Launcher can't allocate multiple Java yet. So you need to close it.
-- But Hey! It might be possible in a future update.
+- But Hey! It might be possible in futures updates.
 ***
 # Add Tempest Launcher to Window Defender Exclusions
 🔰 **Use this method if your window defender/antivirus delete the file but on most PC there is no need to do this.**  
