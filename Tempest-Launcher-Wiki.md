@@ -1,5 +1,5 @@
 - [Can't launch the game.](#why-i-cant-start-the-game)
-- [Add Tempest Launcher to Window Defender Exclusions]
+- [Add Tempest Launcher to Window Defender Exclusions](#add-tempest-launcher-to-window-defender-exclusions)
 ***
 # Why I can't start the game?
 - You can't start the game if Java already running on your PC. Please close it!
