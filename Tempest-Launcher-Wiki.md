@@ -1,4 +1,4 @@
-- [Can't launch the game.](#Why-I-can't-start-the-game?)
+- [Can't launch the game.](#why-i-can't-start-the-game?)
 ***
 ## Why I can't start the game?
 - You can't start the game if Java already running on your PC. Please close it!
