@@ -6,7 +6,7 @@
 ## How to close my Java?
 **To close your running Java.**
 - First, open Task Manager and click **More details** at the bottom of Task Manager.  
-💫 If there is no button with the word More details no need to find it you're already in.
+💫 If there is no button **More details** no need to find it you're already in.
 - Secondly, Scroll and check one by one if you see the **Java process** click on it and press **End task**.
 ### 🔰 Why do I need to close the currently running Java?
 - Currently, Tempest Launcher can't allocate multiple Java yet. So you need to close it.
