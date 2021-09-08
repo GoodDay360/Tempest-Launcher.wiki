@@ -1,4 +1,14 @@
+- Can't Launch the Game
 - [Add Tempest Launcher to Window Defender Exclusions](#add-tempest-launcher-to-window-defender-exclusions)
+***
+# Can't Launch the Game
+### Java error:
+- If you had an error with Java when trying to launch the game. Try to delete the Java folder.
+- The java folder located in `%APPDATA%\Roaming\.minecraft\jvm`
+### Authentication failed
+- This is not an error.
+- When you launch the game and the console closed then Minecraft doesn't open.
+- It's means you enter the wrong Mojang/Microsoft account information.
 ***
 # Add Tempest Launcher to Window Defender Exclusions
 🔰 **Use this method if your window defender/antivirus delete the file but on most PC there is no need to do this.**  
