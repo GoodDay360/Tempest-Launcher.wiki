@@ -1,4 +1,4 @@
-- Can't Launch the Game
+- [Can't Launch the Game](#cant-launch-the-game)
 - [Add Tempest Launcher to Window Defender Exclusions](#add-tempest-launcher-to-window-defender-exclusions)
 ***
 # Can't Launch the Game
