@@ -1,5 +1,8 @@
+- [Launcher Not Open](#launcher-not-open)
 - [Can't Launch the Game](#cant-launch-the-game)
 - [Add Tempest Launcher to Window Defender Exclusions](#add-tempest-launcher-to-window-defender-exclusions)
+***
+# Launcher Not Open
 ***
 # Can't Launch the Game
 ### Java error:
