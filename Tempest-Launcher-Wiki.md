@@ -6,10 +6,10 @@
 - If you try to launch the Launcher and it does not open. There might be a problem with the os and it is unsupported.
 - Either way, we have some solutions if your Launcher is not open and it not os problem.
 - First off is Microsoft Visual C++ Redistributable, since I can't copy DLLs from it because I don't have the license.  
-<- -> You manually install Microsoft Visual C++ Redistributable:
-<- - -> Download:
-<- - - -> for x86 (32 bit) Windows
-<- - - -> for x64 (64 bit) Windows
+          You manually install Microsoft Visual C++ Redistributable:  
+               Download:  
+                    for x86 (32 bit) Windows  
+                    for x64 (64 bit) Windows  
 ***
 # Can't Launch the Game
 ### Java error:
