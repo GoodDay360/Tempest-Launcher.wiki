@@ -2,7 +2,7 @@
 - [Can't Launch the Game](#cant-launch-the-game)
 - [Add Tempest Launcher to Window Defender Exclusions](#add-tempest-launcher-to-window-defender-exclusions)
 ***
-# 🟢 Launcher Not Open
+# 💫 Launcher Not Open
 - If you try to launch the Launcher and it does not open. There might be a problem with the os and it is unsupported.
 - Either way, we have some solutions if your Launcher is not open and it is not os problem.
 - First off is Microsoft Visual C++ Redistributable, since I can't copy DLLs from it because I don't have the license.  
@@ -11,7 +11,7 @@
       - [for x86 (32 bit) Windows](https://aka.ms/vs/16/release/vc_redist.x86.exe)  
       - [for x64 (64 bit) Windows](https://aka.ms/vs/16/release/vc_redist.x64.exe)  
 ***
-# 🟢 Can't Launch the Game
+# 💫 Can't Launch the Game
 ### Java error:
 - If you had an error with Java when trying to launch the game. Try to delete the Java folder.
 - The java folder located in `%APPDATA%\Roaming\.minecraft\jvm`
@@ -20,7 +20,7 @@
 - When you launch the game and the console closed then Minecraft doesn't open.
 - It's means you enter the wrong Mojang/Microsoft account information.
 ***
-# 🟢 Add Tempest Launcher to Window Defender Exclusions
+# 💫 Add Tempest Launcher to Window Defender Exclusions
 🔰 **Use this method if your window defender/antivirus delete the file but on most PC there is no need to do this.**  
 - Open up your window search bar and search `Window Security`<br /><br /><img src="https://i.imgur.com/yOKKqkR.png" width="800" height="600">
 - Follow the below gif to disable Window Defender<br /><br /><img src="https://i.imgur.com/5ns50oU.gif" width="800" height="600">
