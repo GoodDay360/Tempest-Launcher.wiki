@@ -1,5 +1,6 @@
 - [Launcher Not Open](#launcher-not-open)
 - [Can't Launch the Game](#cant-launch-the-game)
+- [Fix Launcher Resolution](#)
 - [Add Tempest Launcher to Window Defender Exclusions](#add-tempest-launcher-to-window-defender-exclusions)
 ***
 # 🔰 Launcher Not Open
@@ -19,6 +20,11 @@
 - This is not an error.
 - When you launch the game and the console closed then Minecraft doesn't open.
 - It's means you enter the wrong Mojang/Microsoft account information.
+***
+# 🔰 Fix Tempest Launcher Resolution
+💫 **Use this method if Launcher Resolution is too huge or too small.**  
+- To fix this issue you need to change your window resolution scale to 125%.<br /><br /><img src="https://i.imgur.com/TCSoZeZ.png" width="800" height="600">
+
 ***
 # 🔰 Add Tempest Launcher to Window Defender Exclusions
 💫 **Use this method if your window defender/antivirus delete the file but on most PC there is no need to do this.**  
