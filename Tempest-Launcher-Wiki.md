@@ -15,7 +15,7 @@
 # 🔰 Can't Launch the Game
 ### 💫 Java error:
 - If you had an error with Java when trying to launch the game. Try to delete the Java folder.
-- The java folder located in `%APPDATA%\Roaming\.minecraft\jvm`
+- Java directory located in `%APPDATA%\Roaming\.minecraft\runtime` [ Window ]
 ### 💫 Authentication failed:
 - This is not an error.
 - When you launch the game and the console closed then Minecraft doesn't open.
